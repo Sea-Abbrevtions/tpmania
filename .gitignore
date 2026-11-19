@@ -1,0 +1,12 @@
+# Generated AVR build output
+build/
+dist/
+*.o
+*.d
+*.elf
+*.hex
+*.map
+*.lss
+*.eep
+*.srec
+.vs/

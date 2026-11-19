@@ -1,0 +1,38 @@
+APPLICABLE LICENSES
+===================
+
+ATMEGA_328P_WS2812_IR_REMOTE
+================
+
+ED POST:    https://edstem.org/au/courses/25776/discussion/2851126
+LIBRARY:    https://github.com/anothermist/ATMEGA_328P_WS2812_IR_REMOTE
+
+License Type and Implications:
+
+--- GNU General Public License v3.0 (GPLv3) ---
+
+--- Implications ---
+  1. Can be used for any purpose, including commercial, private, and patent use. Modification and distribution are permitted.
+
+  2. If distributed:
+        * Product must also be released under GPLv3 license.
+        * All source code must be released.
+        * Users must be allowed to modify and redistribute the source code under the same terms.
+
+oled-display
+================
+
+ED POST:    https://edstem.org/au/courses/25776/discussion/2843126
+LIBRARY:    https://github.com/Sylaina/oled-display
+
+License Type and Implications:
+
+--- GNU General Public License v3.0 (GPLv3) ---
+
+--- Implications ---
+  1. Can be used for any purpose, including commercial, private, and patent use. Modification and distribution are permitted.
+
+  2. If distributed:
+        * Product must also be released under GPLv3 license.
+        * All source code must be released.
+        * Users must be allowed to modify and redistribute the source code under the same terms.
